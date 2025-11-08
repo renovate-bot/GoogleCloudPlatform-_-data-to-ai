@@ -19,7 +19,7 @@ toolbox-core = "^0.3.0"
 
 [tool.poetry.group.dev.dependencies]
 # TODO: verify that we need all the dependencies
-pytest = "^8.3.5"
+pytest = "^9.0.0"
 pytest-mock = "^3.14.0"
 scikit-learn = "^1.6.1"
 pytest-cov = "^6.0.0"
