@@ -15,7 +15,7 @@ pylint = "^3.3.6"
 google-cloud-aiplatform = { extras = ["adk", "agent_engine"], version = "^1.95.0" }
 google-adk = "^1.6.1"
 tzdata = "^2025.2"
-toolbox-core = "^0.3.0"
+toolbox-core = "^1.0.0"
 
 [tool.poetry.group.dev.dependencies]
 # TODO: verify that we need all the dependencies
